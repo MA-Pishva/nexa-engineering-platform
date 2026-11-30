@@ -1,0 +1,12 @@
+# Auto-detect text files and handle line endings automatically.
+* text=auto
+
+# Enforce LF for file types that should always use Unix line endings.
+*.py text eol=lf
+*.js text eol=lf
+*.sh text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
