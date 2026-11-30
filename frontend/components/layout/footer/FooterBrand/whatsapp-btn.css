@@ -1,0 +1,49 @@
+.footer-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.Btn {
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition-duration: 0.4s;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.whatsapp {
+  background: linear-gradient(45deg, #1e3a8a 0%, #1d4ed8 100%); 
+}
+
+.Btn:hover {
+  width: 110px;
+  border-radius: 30px;
+}
+
+.text {
+  position: absolute;
+  color: #fff;
+  width: 120px;
+  font-weight: 600;
+  opacity: 0;
+  transition-duration: 0.4s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  transition-duration: 0.3s;
+  color: #fff; 
+  font-size: 20px;
+  line-height: 1;
+}
+
+.Btn:hover .text { opacity: 1; }
+.Btn:hover .icon { opacity: 0; }

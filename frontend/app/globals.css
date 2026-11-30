@@ -1,0 +1,195 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  --background: #ffffff;
+  --foreground: #ffffff;
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, sans-serif,
+               "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+  --tv-bg: #0D1117;     /* site dark bg */
+  --tv-accent: #3B82F6; /* primary blue */
+  --tv-accent-2: #2563EB;
+  --tv-accent-3: #1D4ED8;
+  --tv-border: #1f2a37; /* deep slate border */
+  --tv-screen: #0b1220; /* inner screen */
+  --tv-text: #e5f0ff;   /* light blue/white */
+  --tv-subtext: #c7d7ff;
+}
+
+html[dir='rtl'] {
+  --font-sans: var(--font-vazirmatn), ui-sans-serif, system-ui, sans-serif,
+               "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--foreground);
+  background: var(--background);
+}
+
+.font-sans { font-family: var(--font-sans) !important; }
+
+
+.loader {
+  --ANIMATION-DELAY-MULTIPLIER: 70ms;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  gap: 0.5rem;   
+
+}
+.loader span {
+  padding: 0;
+  margin: 0;
+  letter-spacing: 0;           
+  animation-delay: 0s;
+  transform: translateY(4rem);
+  animation: hideAndSeek 1s alternate infinite cubic-bezier(0.86, 0, 0.07, 1);
+  display: inline-block;       
+
+}
+
+.loader .l {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 0);
+}
+.loader .o {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 1);
+}
+.loader .a {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 2);
+}
+.loader .d {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 3);
+}
+.loader .ispan {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 4);
+}
+.loader .n {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 5);
+}
+.loader .g {
+  animation-delay: calc(var(--ANIMATION-DELAY-MULTIPLIER) * 6);
+}
+.letter {
+  width: fit-content;
+  height: 4.2rem;
+}
+.i {
+  margin-inline: 5px;
+}
+@keyframes hideAndSeek {
+  0% {
+    transform: translateY(4rem);
+  }
+  100% {
+    transform: translateY(0rem);
+  }
+}
+
+@layer utilities {
+  .tv-sm { --tv-w: 300px; }
+  .tv-md { --tv-w: 520px; }
+  .tv-lg { --tv-w: 640px; }
+}
+
+.tv-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tv-screen {
+  position: relative;
+  width: var(--tv-w);
+  height: calc(var(--tv-w) * 0.65);
+  background: var(--tv-screen);
+  border: 10px solid var(--tv-border);
+  border-radius: 12px;
+  box-shadow:
+    0 0 30px rgba(0, 0, 0, 0.65),
+    inset 0 0 60px rgba(255, 255, 255, 0.06),
+    0 0 0 2px rgba(59, 130, 246, 0.25);
+  overflow: hidden;
+}
+
+.static {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    #0a1324 0px,
+    #0a1324 1px,
+    #0f1e3a 1px,
+    #0f1e3a 2px,
+    rgba(59, 130, 246, 0.3) 2px,
+    rgba(59, 130, 246, 0.3) 3px
+  );
+  animation: flicker 0.12s steps(20) infinite;
+  z-index: 1;
+  opacity: 0.85;
+}
+
+.error-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 16px;
+}
+
+.error-title {
+  color: var(--tv-accent);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-shadow:
+    0 0 8px rgba(37, 99, 235, 0.75),
+    2px 2px 0 rgba(13, 17, 23, 0.8);
+  animation: glitch 0.5s infinite;
+}
+
+.error-subtitle {
+  color: var(--tv-text);
+  font-size: 16px;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.error-detail {
+  color: var(--tv-subtext);
+  font-size: 14px;
+  margin-top: 6px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.tv-stand {
+  width: calc(var(--tv-w) * 0.5);
+  height: 10px;
+  background: var(--tv-border);
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.7);
+}
+
+
+/* Animations */
+@keyframes flicker {
+  0%   { opacity: 0.8; transform: scaleY(1); }
+  50%  { opacity: 1;   transform: scaleY(1.01); }
+  100% { opacity: 0.75;transform: scaleY(0.99); }
+}
+@keyframes glitch {
+  0%   { transform: translateY(0) skewX(3deg);   opacity: 0.95; }
+  25%  { transform: translateY(-0.5px) skewX(-3deg); opacity: 0.9; }
+  50%  { transform: translateY(0) skewX(0deg);   opacity: 1; }
+  75%  { transform: translateY(0.5px) skewX(-3deg);  opacity: 0.9; }
+  100% { transform: translateY(0) skewX(3deg);   opacity: 0.95; }
+}
