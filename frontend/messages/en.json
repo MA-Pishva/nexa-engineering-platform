@@ -1,0 +1,343 @@
+{
+  "Nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "request": "Request Service",
+    "brand": "Nexa Engineering",
+    "logoAlt": "Nexa Engineering Logo",
+    "toggleMenu": "Toggle menu",
+    "toggleTheme": "Toggle theme",
+    "switchTo": "فارسی"
+  },
+  "ProjectIntro": {
+    "featured": "Featured",
+    "projects": "Projects",
+    "loading": "Loading projects…",
+    "failed": "Failed to load projects.",
+    "empty": "No projects to display.",
+    "viewAll": "View Full Projects",
+    "noImage": "No image",
+    "subtitle": "Showcasing our expertise through successful project implementations across diverse industries.",
+    "viewItem": "View {title}",
+    "viewItemBase": "View"
+  },
+  "AboutValues": {
+    "title_html": "Our <span>Values</span>",
+    "subtitle": "The principles that guide every decision we make and every solution we deliver, ensuring excellence in all our engineering endeavors.",
+    "loading": "Loading values…",
+    "error": "Failed to load values",
+    "empty": "No values available."
+  },
+  "Footer": {
+    "description": "Leading engineering and project management company delivering innovative solutions for complex industrial challenges across diverse sectors.",
+    "services": {
+      "title": "Services"
+    },
+    "social": {
+      "whatsapp": "WhatsApp"
+    },
+    "company": {
+      "title": "Company",
+      "items": {
+        "contactUs": "Contact Us"
+      }
+    },
+    "rights": "All rights reserved.",
+    "copyright": "© {year} {brand}. All rights reserved."
+  },
+  "CTA": {
+    "title_html": "Ready to Transform Your <span>Vision</span>?",
+    "subtitle": "Let's discuss how our engineering expertise can drive your next project to success.",
+    "primary": "Contact Us",
+    "secondary": "Request Service"
+  },
+  "ServiceIntro": {
+    "title_html": "Our <span>Services</span>",
+    "loading": "Loading services…",
+    "failed": "Failed to load services.",
+    "empty": "No services to display.",
+    "exploreAll": "Explore All Services",
+    "subtitle": "Comprehensive engineering solutions designed to tackle the most complex industrial challenges with precision and innovation.",
+    "noImage": "No image"
+  },
+  "AboutHero": {
+    "title_html": "About <span>{brand}</span>",
+    "subtitle": "Two decades of engineering excellence, driving innovation in B2B solutions and delivering complex projects that shape the future of industry.",
+    "stats": {
+      "years": "Years Experience",
+      "engineers": "Expert Engineers",
+      "projects": "Successful Projects"
+    }
+  },
+  "AboutStory": {
+    "title_html": "Our <span>Story</span>",
+    "imageAlt": "Our Story",
+    "p1": "Founded in 2020, {brand} emerged from a vision to bridge the gap between traditional engineering practices and cutting-edge technological solutions. What started as a small consulting firm has evolved into a leading B2B engineering powerhouse.",
+    "p2": "Our journey began with a simple belief: that complex engineering challenges require innovative thinking, meticulous planning, and unwavering commitment to excellence. Over the past two decades, we've proven this philosophy through hundreds of successful projects.",
+    "p3": "Today, we stand at the forefront of engineering innovation, combining decades of expertise with the latest technologies to deliver solutions that not only meet but exceed our clients' expectations."
+  },
+  "AboutTeam": {
+    "loading": "Loading team…",
+    "error": "Failed to load team",
+    "empty": "No team profiles to display.",
+    "title_html": "Leadership <span>Team</span>",
+    "subtitle": "Meet the visionary leaders driving our engineering excellence and shaping the future of B2B solutions.",
+    "noPhoto": "No photo",
+    "readMore": "Read more",
+    "showLess": "Show less",
+    "experience": "{years}+ years",
+    "imageAlt": "{name}'s photo"
+  },
+  "ContactForm": {
+    "title": "Send Message",
+    "labels": {
+      "name": "Your Name *",
+      "email": "Email Address *",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Enter your full name",
+      "email": "Enter your email address",
+      "message": "Tell us about your inquiry, questions, or how we can help you..."
+    },
+    "charCount": "{count}/{max} characters",
+    "submit": "Send Message",
+    "sending": "Sending Message...",
+    "success": "Thank you! Your message has been sent successfully. We'll get back to you soon.",
+    "fallbackError": "Something went wrong. Please try again.",
+    "errors": {
+      "invalidEmail": "Please enter a valid email."
+    }
+  },
+  "ContactHero": {
+    "title_html": "Contact <span>Us</span>",
+    "subtitle": "Have questions or want to learn more about our services? We'd love to hear from you. Send us a message and we'll respond promptly.",
+    "imageAlt": "Contact hero background"
+  },
+  "ContactInfo": {
+    "title": "Get In Touch",
+    "intro": "We're here to answer your questions and provide information about our engineering services. Reach out to us through any of the channels below.",
+    "contact": {
+      "address": {
+        "title": "Address",
+        "info": "123 Engineering Plaza, Suite 450\nNew York, NY 10001\nUnited States"
+      },
+      "phone": {
+        "title": "Phone",
+        "info": "+1 (555) 123-4567"
+      },
+      "email": {
+        "title": "General Inquiries",
+        "info": "contact@nexa-engineering.com"
+      }
+    },
+    "business": {
+      "title": "Business Hours",
+      "days": {
+        "weekdays": "Monday - Friday",
+        "saturday": "Saturday",
+        "sunday": "Sunday"
+      },
+      "hours": {
+        "weekdays": "9:00 AM - 6:00 PM EST",
+        "saturday": "10:00 AM - 2:00 PM EST",
+        "closed": "Closed"
+      }
+    },
+    "consultation": {
+      "title": "Need Project Consultation?",
+      "intro": "For detailed project discussions and service requests, please use our dedicated consultation form."
+    }
+  },
+  "ProjectsGrid": {
+    "loading": "Loading projects…",
+    "failed": "Failed to load projects.",
+    "empty": "No projects to display.",
+    "title_html": "Featured <span>Projects</span>",
+    "subtitle": "Discover how we've helped leading organizations achieve their engineering goals with innovative solutions and meticulous execution.",
+    "client": "Client: {client}",
+    "noImage": "No image",
+    "viewDetails": "View Details"
+  },
+  "ProjectsHero": {
+    "title_html": "Our <span>Projects</span>",
+    "subtitle": "Explore our successful engineering projects that demonstrate innovation, precision, and excellence in delivering complex B2B solutions across various industries.",
+    "stats": {
+      "completed": "Projects Completed",
+      "satisfaction": "Client Satisfaction",
+      "industries": "Industries Served"
+    }
+  },
+  "ProjectsStats": {
+    "labels": {
+      "totalInvestment": "Total Investment",
+      "countries": "Countries",
+      "teamMembers": "Team Members",
+      "yearsExperience": "Years Experience"
+    },
+    "currency": {
+      "usd": "USD"
+    }
+  },
+  "ProjectDetail": {
+    "loading": "Loading project…",
+    "notFoundTitle": "Project Not Found",
+    "notFoundSubtitle": "The requested project could not be found.",
+    "backToProjects": "Back to Projects",
+    "labels": {
+      "client": "Client",
+      "value": "Value",
+      "duration": "Duration",
+      "location": "Location"
+    },
+    "sections": {
+      "challenges": "Project Challenges",
+      "solutions": "Our Solutions",
+      "technologies": "Technologies Used",
+      "results": "Project Results"
+    },
+    "cta": {
+      "title": "Ready to Start Your Project?",
+      "subtitle": "Let our expert team help you achieve similar results with innovative engineering solutions tailored to your needs.",
+      "button": "Request Service"
+    }
+  },
+  "ServicesCTA": {
+    "title_html": "Ready to Start Your <span>Next Project?</span>",
+    "subtitle": "Partner with {brand} for innovative engineering solutions that drive your business forward with precision and excellence.",
+    "primary": "Request Service",
+    "secondary": "View Our Projects"
+  },
+  "ServicesHero": {
+    "title_html": "Engineering <span>Excellence</span>",
+    "subtitle": "Comprehensive B2B engineering solutions powered by cutting-edge technology and decades of expertise in complex industrial project management.",
+    "primary": "Explore Services",
+    "secondary": "Contact Us"
+  },
+  "ServicesList": {
+    "title_html": "Our <span>Services</span>",
+    "subtitle": "Comprehensive engineering solutions tailored to meet the most demanding requirements of modern industrial projects and B2B partnerships.",
+    "loading": "Loading services…",
+    "failed": "Failed to load services.",
+    "empty": "No services to display.",
+    "noImage": "No image"
+  },
+  "AsyncInfiniteSelect": {
+    "placeholder": "Select…",
+    "error": "Failed to load",
+    "loading": "Loading…",
+    "loadingMore": "Loading more…",
+    "scrollMore": "Scroll to load more",
+    "noResults": "No results",
+    "endOfList": "End of list"
+  },
+  "ServiceRequestHero": {
+    "title_html": "Request <span>Service</span>",
+    "subtitle": "Ready to discuss your next engineering project? Our expert team is here to provide service and develop innovative solutions tailored to your specific needs.",
+    "imageAlt": "Service request hero background"
+  },
+  "ServiceRequestInfo": {
+    "title": "Contact Information",
+    "subtitle": "Our engineering experts are ready to discuss your project requirements and provide comprehensive service.",
+    "methods": {
+      "phone": {
+        "title": "Phone",
+        "description": "Mon–Fri 9AM–6PM (EST/IRST)"
+      },
+      "email": {
+        "title": "Email",
+        "description": "24/7 response within 2 hours"
+      },
+      "offices": {
+        "title": "Our Offices",
+        "description": "Visit us at one of our locations.",
+        "projects_completed": "Projects Completed",
+        "client_satisfaction": "Client Satisfaction"
+      }
+    },
+    "findUs": "Find Us",
+    "mapTitle": "Office locations map",
+    "loading": "Loading...",
+    "error": "Error loading offices data."
+  },
+  "ServiceRequestForm": {
+    "title": "Request Service",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "jobTitle": "Job Title",
+    "sectionCompany": "Company & Location",
+    "companyName": "Company Name",
+    "companyEmail": "Company Email",
+    "phoneNumber": "Phone Number",
+    "websiteOptional": "Website (optional)",
+    "address": "Address",
+    "sectionServiceRequired": "Service Required",
+    "serviceLabel": "Service",
+    "loadingServices": "Loading services…",
+    "failedLoadServices": "Failed to load services",
+    "selectService": "Select service",
+    "sectionProjectDescription": "Project Description",
+    "projectPlaceholder": "Details, goals, constraints, timeline...",
+    "charCount": "{count}/{max}",
+    "previous": "Previous",
+    "next": "Next",
+    "submitting": "Submitting…",
+    "submitRequest": "Submit Request",
+    "successMessage": "Thank you! Your service request has been submitted successfully.",
+    "errorMessage": "Something went wrong. Please try again.",
+    "errorSelectCity": "Please select a city.",
+    "errorSelectService": "Please select a service before submitting.",
+    "phoneHint": "Format: +code and xxx-xxx-xxxx",
+    "invalidPhoneDigits": "Use xxx-xxx-xxxx.",
+    "invalidPhoneCode": "Invalid phone code."
+  },
+  "CountrySelect": {
+    "label": "Country",
+    "placeholder": {
+      "default": "Select a country",
+      "loading": "Loading countries…",
+      "error": "Failed to load countries"
+    }
+  },
+  "StateSelect": {
+    "label": "State / Province",
+    "placeholder": {
+      "needCountry": "Select country first",
+      "default": "Select a state",
+      "loading": "Loading states…",
+      "error": "Failed to load states"
+    }
+  },
+  "CitySelect": {
+    "label": "City",
+    "placeholder": {
+      "needState": "Select state first",
+      "default": "Select a city",
+      "loading": "Loading cities…",
+      "error": "Failed to load cities"
+    }
+  },
+  "PhoneCodeSelect": {
+    "label": "Phone Code",
+    "placeholder": {
+      "default": "Phone code",
+      "loading": "Loading…",
+      "error": "Failed to load"
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "message": "We couldn’t find the page you were looking for. It may have been moved or deleted.",
+    "actionLabel": "Go to homepage"
+  },
+    "ErrorPage": {
+    "title": "Something went wrong",
+    "messageDefault": "An unexpected error occurred.",
+    "tryAgain": "Try again",
+    "goHome": "Go to homepage",
+    "details": "Technical details"
+  }
+}
