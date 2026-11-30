@@ -1,0 +1,22 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+mysqlclient = "*"
+django-debug-toolbar = "*"
+djangorestframework = "*"
+django-filter = "*"
+pillow = "*"
+django-cors-headers = "*"
+django-parler = "*"
+requests = "*"
+python-docx = "*"
+whitenoise = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
